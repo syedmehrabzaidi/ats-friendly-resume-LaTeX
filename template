@@ -1,0 +1,47 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usepackage{enumitem}\setlist[itemize]{leftmargin=*,noitemsep}
+\usepackage{hyperref}\hypersetup{colorlinks=true,urlcolor=blue}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Large YOUR NAME} \\[-2pt]
+    \small City, Country $|$ +XX XXX XXX XXXX $|$ email@example.com \\
+    \href{https://github.com/username}{GitHub} $|$ \href{https://linkedin.com/in/username}{LinkedIn}
+\end{center}
+
+\vspace{6pt}
+
+\section*{Summary}
+AI/ML-focused engineer experienced in LLMs, RAG, FastAPI/Django, Docker deployments, and agentic systems.
+
+\section*{Experience}
+\textbf{AI Python Developer} \hfill Company · 2022–Present
+\begin{itemize}
+    \item Built LLM-powered chatbots with RAG
+    \item Deployed quantized models with vLLM/BentoML
+    \item Fine-tuned TTS models (NeMo/Riva)
+\end{itemize}
+
+% More positions...
+
+\section*{Projects}
+\textbf{AI Support Agent (Confidential)} 
+\begin{itemize}
+    \item RAG + LLM conversational system
+    \item gRPC microservices \& GPU Docker
+\end{itemize}
+
+\section*{Skills}
+Python • FastAPI • Django • LLMs • RAG • Docker • gRPC • PostgreSQL • Redis • n8n
+
+\section*{Education}
+B.Sc. Software Engineering \hfill University · 2021
+
+\section*{Certifications}
+AIC (PIAIC) · 2022
+
+\end{document}
