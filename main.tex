@@ -1,0 +1,153 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{helvet}                     % Helvetica (Arial look-alike, built-in)
+\renewcommand{\familydefault}{\sfdefault} % Use sans-serif as default
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\color{gray}\titlerule]
+\titlespacing{\section}{0pt}{10pt}{4pt}
+
+% Subsections (jobs/projects)
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{6pt}{2pt}
+
+% Hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}
+
+% No page numbers
+\pagenumbering{gobble}
+
+\begin{document}
+
+% Header
+\begin{center}
+    \textbf{\LARGE Syed Mehrab} \\
+    \vspace{4pt}
+    Karachi, Pakistan 75070 \ $|$ \ +92 342 288 3720 \ $|$ \ 
+    \href{mailto:syedmehrab2288@gmail.com}{syedmehrab2288@gmail.com} \\
+    \href{https://github.com/syedmehrabzaidi}{GitHub} \ $|$ \ 
+    \href{https://www.linkedin.com/in/syed-mehrab-18934220a/}{LinkedIn} \\
+    \vspace{4pt}
+
+\end{center}
+
+\vspace{8pt}
+
+\section{Professional Summary}
+AI-focused Software Engineer with expertise in building production-ready AI systems using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and backend microservices architecture. Proven track record in developing scalable chatbot platforms, deploying quantized LLMs, implementing gRPC-based distributed systems with GPU acceleration, fine-tuning multilingual text-to-speech models, optimizing inference pipelines with BentoML and vLLM, and containerizing AI services for cloud deployment. Strong foundation in Python, Django, FastAPI, RAG pipelines, vector databases, and AI automation workflows using n8n.
+
+\section{Professional Experience}
+
+\subsection{AI Python Developer}
+\textbf{Next Generation Innovations (NGI)} \hfill Karachi, Pakistan \\
+February 2022 -- Present
+\begin{itemize}[leftmargin=*]
+    \item Architected and deployed AI-powered chatbot systems leveraging Large Language Models and Retrieval-Augmented Generation for enterprise conversational AI applications
+    \item Engineered gRPC microservices architecture enabling high-performance communication between distributed AI components with optimized latency and throughput
+    \item Containerized AI services using Docker with GPU acceleration support, achieving production-ready deployment pipelines for text-to-speech and LLM inference workloads
+    \item Fine-tuned multilingual TTS models for German and English using NVIDIA NeMo and Riva, improving speech naturalness and language-specific phonetic accuracy
+    \item Deployed and optimized quantized Large Language Models including DeepSeek, Mistral-7B, and TinyLlama using BentoML and vLLM, reducing memory footprint while maintaining inference quality
+    \item Initiated research and development of agentic AI systems for autonomous task execution and decision-making workflows
+    \item Collaborated with cross-functional teams on infrastructure provisioning, performance optimization, and production support
+    \item Contributed to Django-based backend development with focus on API reliability, database optimization, and system performance
+\end{itemize}
+
+\subsection{Trainee Python Developer}
+\textbf{Next Generation Innovations (NGI)} \hfill Karachi, Pakistan \\
+October 2021 -- January 2022
+\begin{itemize}[leftmargin=*]
+    \item Developed Django-based web applications with emphasis on backend architecture, database design, and application performance optimization
+    \item Implemented RESTful APIs for client-server communication and integrated third-party services
+\end{itemize}
+
+\subsection{Django Intern (Part-time)}
+\textbf{Crop2x} \hfill Karachi, Pakistan \\
+July 2021 -- September 2021
+\begin{itemize}[leftmargin=*]
+    \item Built and maintained REST APIs using Django REST Framework with PostgreSQL database backend and Redis caching layer
+    \item Debugged production issues and provided technical support using Jira for ticket management
+    \item Implemented asynchronous task processing with Celery for background job execution and scheduled operations
+\end{itemize}
+
+\subsection{Web Developer Intern}
+\textbf{Vivotic Solucion} \hfill Karachi, Pakistan \\
+June 2021 -- August 2021
+\begin{itemize}[leftmargin=*]
+    \item Developed front-end features for web applications using JavaScript and modern web development frameworks
+    \item Maintained and enhanced existing web application codebases with focus on user interface responsiveness and cross-browser compatibility
+\end{itemize}
+
+\section{Selected Projects}
+
+\subsection{AI-Powered Virtual Support Agent (heronOS)}
+Customizable LLM and RAG-based virtual agent providing end-to-end online customer support with video avatar capabilities.
+\begin{itemize}[leftmargin=*]
+    \item Led development of LLM- and RAG-powered conversational systems for advanced, context-aware interactions
+    \item Built gRPC microservices with streaming support for efficient communication between distributed AI components
+    \item Containerized AI services with Docker and GPU acceleration for scalable production deployments
+    \item Fine-tuned multilingual TTS models (English \& German) using NVIDIA NeMo/Riva for enhanced naturalness and accuracy
+    \item Optimized quantized LLMs (DeepSeek, Mistral-7B, TinyLlama) using BentoML and vLLM for reduced memory footprint and high inference performance
+\end{itemize}
+
+\subsection{Fintech Savings \& Investment Platform (Confidential Fintech Solution)}
+Interactive platform enabling small-amount savings, multi-investment management, and real-time portfolio tracking via dynamic dashboards.
+\begin{itemize}[leftmargin=*]
+    \item Developed secure Django backend APIs to handle savings, investments, transactions, and financial data protection
+    \item Built graph-based APIs for displaying portfolio statistics and delivering clear financial insights
+    \item Integrated push notifications and SMS services for real-time user engagement and updates
+\end{itemize}
+
+\subsection{Telehealth Platform (Health-at-Hand)}
+Accessible health services platform with secure data handling, user-focused features, and healthcare interoperability standards.
+\begin{itemize}[leftmargin=*]
+    \item Engineered Django backend services for secure management of health-related data and transactions
+    \item Implemented interactive dashboards and notification systems to enhance user experience and engagement
+    \item Integrated HL7 FHIR-compliant RESTful APIs to enable seamless interoperability with external systems (EHRs, labs, monitoring devices), supporting standardized clinical data exchange and regulatory compliance
+\end{itemize}
+
+\subsection{Automated Lead Generation \& Booking System (n8n Workflow)}
+Intelligent automation integrating RAG-powered chatbot with calendar booking and inbound call handling (e.g., for gyms/fitness businesses).
+\begin{itemize}[leftmargin=*]
+    \item Designed RAG-enhanced LLM chatbot for natural, context-aware conversations
+    \item Built automated calendar booking logic integrated with inbound call systems
+    \item Created lead capture, qualification, and generation workflows for business clients
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Languages:} Python, JavaScript, SQL
+    \item \textbf{Backend \& Frameworks:} Django, FastAPI, Django REST Framework
+    \item \textbf{AI \& LLM:} Large Language Models (LLMs), Hugging Face Transformers, BentoML, vLLM, Model Quantization, RAG, Vector Databases, Embedding Models
+    \item \textbf{TTS \& Audio:} Multilingual TTS, NVIDIA NeMo, NVIDIA Riva, Speech Synthesis, Audio Processing, Fine-tuning
+    \item \textbf{Models:} DeepSeek, Mistral-7B, TinyLlama
+    \item \textbf{Infrastructure \& Deployment:} Docker, GPU Acceleration, gRPC, Microservices, REST APIs, Git, CI/CD Pipelines
+    \item \textbf{Databases \& Caching:} PostgreSQL, Redis
+    \item \textbf{Task Processing:} Celery, Background Jobs
+    \item \textbf{AI Automation:} n8n, Agentic AI Systems, Workflow Orchestration
+    \item \textbf{Frontend:} Next.js, Vercel AI SDK, JavaScript, Responsive Design
+\end{itemize}
+
+\section{Education}
+\textbf{Bachelor of Science in Software Engineering} \\
+Iqra University, Karachi, Pakistan \hfill June 2021 \\
+CGPA: 3.01
+
+\textbf{HSC (Intermediate), Science} \\
+Malir Degree Government Science College, Karachi, Pakistan \hfill May 2015
+
+\section{Certifications}
+\begin{itemize}[leftmargin=*]
+    \item Artificial Intelligence Certificate (AIC) -- Presidential Initiative for Artificial Intelligence \& Computing (PIAIC) \hfill December 2022
+    \item Mobile App Development and Web Graphics -- Institute of Business Administration (IBA) \hfill March 2021
+\end{itemize}
+
+\end{document}
